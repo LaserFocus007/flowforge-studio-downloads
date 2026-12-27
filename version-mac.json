@@ -1,4 +1,5 @@
 {
-  "version": "4.0.3",
-  "note": "Diverged runs stop automatically, one-click option to let us check your error message, 4K pictures from the MCP. The old blueCFD-Core is removed: please confirm the Windows prompt."
+  "version": "4.0.4",
+  "note": "1st Mac version",
+  "signed": "FLOWFORGE1.eyJwcm9kdWN0IjoiZmxvd2ZvcmdlLXN0dWRpby11cGRhdGUtbWFjLWFybTY0Iiwic2hhMjU2IjoiM2JhNTM5MDc0MjI4ZDEwYzJlODQ0YTNjNzc5OGNmMDQxZjA1OTVmZmE4ODJmZTE1NzEwNmRiZGFmNjFlMDlmMyIsInNpemUiOjcwODU0ODA2LCJ2ZXJzaW9uIjoiNC4wLjQifQ.kelN1PehSCfkCiDmGKFZXVDTDny5zq_gNMZJHxYB2MWj5jeSIjOUJP3Kpe4L2yZqVoEn-DNd3VHVgPLKVxfNp32EojrjCWikJYutd6Z4SnkIM0YjQdtNmM_J2ELdJuJF06TxBOSuSrN0kYtxqZ26fi_IIrHwAAcBCxS3xx_SVdXcRT11IUWEPSsS2L32C4zyUt2gNDXs5818WX08hPTXmr60CJ0VP20GPaK8lmeiN6hfhFNLdwORzF2N1eOF8PtygmFu205gddNmzsc2AfwajVrbo4OfB2uszODURPMqjCNPxYXLm1utBTQyWJClteKE8j-5nBHRrnNHJ_a1fE70RQ"
 }
