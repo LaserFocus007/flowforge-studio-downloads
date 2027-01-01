@@ -1,5 +1,5 @@
 {
-  "version": "4.1.1",
-  "note": "Better wheel detection, PC stays awake during simulations, minor improvements & fixes for Track Ray",
-  "signed": "FLOWFORGE1.eyJwcm9kdWN0IjoiZmxvd2ZvcmdlLXN0dWRpby11cGRhdGUiLCJzaGEyNTYiOiJkOTMzZDRmYjhkNWE4YjdlNjQ0NTVkZTFlM2VmYjdlMjI1OTA0YzY1ZjI1NmQ2YzJiM2FjNzBmZTE5MWZiNmU2Iiwic2l6ZSI6NTczNTA0NjcsInZlcnNpb24iOiI0LjEuMSJ9.QNhMLX6HpcRPQUAeM53dxXD3fwYNT88W4v3ZK0qo5Zs5rBQjivOrqesRCi8FaIPEUGHrmnV6ZXFBdz9oxICi1ioklvaCGEyZviNMCzxvW2owqwOpR_6RNCBzMs6SleYy85owjXxjWBIcGTIhwzOjMuZ0DhYUcw58x87W1C9u6twOjH8to-X11a8_zDRo_BB6VBUN3PkDlWbdfxYuZeIZZKWZnvA3y9WsoxluYyCusOGe0k7SMQnaWPrhodRfzE3JWImdgTSBkgO9sbn8f11j9mFCZ9pBs7eeGVcGbpPx0TM0-09EvUvadawPxmGI3udxJ0DZ1WdHjNCjup14DghGyg"
+  "version": "4.2.0",
+  "note": "New PDF report with all settings. Cloud runs are much faster: Flowforge now points this out. Start the trial right in the app; licence code lost? Your e-mail address is enough.",
+  "signed": "FLOWFORGE1.eyJwcm9kdWN0IjoiZmxvd2ZvcmdlLXN0dWRpby11cGRhdGUiLCJzaGEyNTYiOiI0Yzg4MWNhOWE4ODA5ODE5Y2E1ZDlhZDJkM2E1MTk3M2IwZDQ1ZGY5OGM1MDJmNDJmODgxNTYyNmNkMWM3ZjEyIiwic2l6ZSI6NTc1MDg2ODgsInZlcnNpb24iOiI0LjIuMCJ9.kDyvEB0b1UmWDJWrhd09MUeVeBDR2fumSh5r4IGpAjHWQ7fACOYKcuyS-KBnnORLreuaM4tTzO2PNqTINZSmE3a53OUxuWB67fqfdUSIsKFA-KLp-JXr1ZFJx-6zAKww8aGdy36ALZeIdkLO64YtRSKcnKRoTtrGNKeWQYFtIG1gs5BQEA2M7YKIyNvqDWY8PIvp-e6NWiWQfMOkYytfXb5KUr3SOQzySjz4PkS0CBSATdAntASiVARS10z13uNNxzLe6Tkw9f_mnodqQYc8fK21vYuIOv8J10QuT0ShAj_jwsNEjzos-PTX5DVR9Ch0XQLngxYcIe_p4a320yBdHA"
 }
